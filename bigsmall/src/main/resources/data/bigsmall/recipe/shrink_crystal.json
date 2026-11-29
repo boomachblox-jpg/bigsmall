@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": ["minecraft:amethyst_shard", "minecraft:ender_pearl", "minecraft:redstone"],
+  "result": {"id": "bigsmall:shrink_crystal", "count": 1}
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "bigsmall",
+  "version": "${version}",
+  "name": "Big & Small",
+  "description": "Cristalli che ti rimpiccioliscono o ti ingrandiscono in qualsiasi dimensione, con fix per i blocchi con buchi.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["it.bigsmall.BigSmall"]
+  },
+  "mixins": ["bigsmall.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

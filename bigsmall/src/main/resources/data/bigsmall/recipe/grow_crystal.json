@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": ["minecraft:amethyst_shard", "minecraft:ender_pearl", "minecraft:glowstone_dust"],
+  "result": {"id": "bigsmall:grow_crystal", "count": 1}
+}
